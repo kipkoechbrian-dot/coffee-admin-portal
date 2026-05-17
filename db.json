@@ -1,0 +1,25 @@
+{
+  "coffee": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, nutty flavor",
+      "origin": "Columbia",
+      "price": 10
+    },
+    {
+      "id": 2,
+      "name": "House Blend",
+      "description": "Dark Roast, rich flavor",
+      "origin": "Vietnam",
+      "price": 12
+    },
+    {
+      "name": "black",
+      "description": "darkblack",
+      "origin": "kenya",
+      "price": 10,
+      "id": 3
+    }
+  ]
+}
